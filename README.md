@@ -32,8 +32,8 @@ Um aprendizado que posso levar para outra peça é procurar o que se repete ante
 
 A modelagem segue o tutorial do canal **Learn It**. As capturas acima mostram o meu modelo no Fusion.
 
-- [Primeira aula do bloco](https://youtu.be/MGczyQznXSo)
-- [Segunda aula do bloco](https://youtu.be/u2e9FC4kr7I)
+- [Primeira aula do bloco](https://youtu.be/u2e9FC4kr7I)
+- [Segunda aula do bloco](https://youtu.be/MGczyQznXSo)
 - [Playlist completa do motor V8](https://www.youtube.com/playlist?list=PLLm7Yjr9z_z25rrJWxH_SRSCWenc3xQQz)
 
 **Próxima etapa da playlist** — cárter de óleo.
