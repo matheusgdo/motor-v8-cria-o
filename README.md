@@ -32,22 +32,44 @@ Um aprendizado que posso levar para outra peça é procurar o que se repete ante
 
 A modelagem segue o tutorial do canal **Learn It**. As capturas acima mostram o meu modelo no Fusion.
 
-- [Primeira aula do bloco](https://youtu.be/u2e9FC4kr7I)
-- [Segunda aula do bloco](https://youtu.be/MGczyQznXSo)
+- [Primeira aula do bloco](https://youtu.be/MGczyQznXSo)
+- [Segunda aula do bloco](https://youtu.be/u2e9FC4kr7I)
 - [Playlist completa do motor V8](https://www.youtube.com/playlist?list=PLLm7Yjr9z_z25rrJWxH_SRSCWenc3xQQz)
 
-**Próxima etapa da playlist** — cárter de óleo.
+## Etapa 2 · Conjunto do cárter de óleo
 
-<!-- Para registrar a próxima peça, copie a estrutura abaixo e preencha fora deste comentário.
+Modelei o cárter como um componente separado e depois o montei na parte inferior do bloco. Na peça isolada dá para ver a cavidade que recebe o óleo. A borda plana ao redor dela é a flange, onde ficam os 18 furos de fixação.
 
-## Etapa 2 · Nome da peça
+![Cárter isolado em perspectiva, com a flange perfurada e a cavidade interna visíveis](imagens/carter-perspectiva.png)
 
-O que modelei e como a peça se relaciona com o conjunto.
+### Do esboço à peça oca
 
-![Detalhe que quero mostrar](imagens/nome-da-peca.png)
+Parti de um retângulo de 8,5 × 4,25 polegadas na origem local do componente. Na primeira extrusão, formei a flange. Na segunda, usei o ângulo de inclinação de −15° para estreitar as paredes em direção ao fundo. Com um corte passante e arredondamentos (*Fillet*), dei forma ao perfil externo.
 
-Ferramenta que usei, onde a apliquei e por que escolhi essa operação.
-O que aprendi e em qual outro projeto poderia aplicar a mesma ideia.
+Na aula, a ordem das operações fez diferença no alojamento do mancal. Ao mover a geometria do alojamento para antes de *Shell* na linha do tempo, o Fusion já considerava esse contorno ao gerar as paredes de 0,2 pol. Na vista frontal, consigo identificar o recorte semicircular que se alinha à abertura do bloco.
 
-[Aula de referência](URL)
--->
+| Vista frontal · recorte do mancal | Vista lateral · inclinação das paredes |
+| --- | --- |
+| ![Recorte semicircular na extremidade do cárter](imagens/carter-frente.png) | ![Perfil longitudinal do cárter com os detalhes repetidos](imagens/carter-lateral.png) |
+
+### Como distribuí a furação
+
+O plano tangente deu uma referência para posicionar o primeiro furo com rebaixo cilíndrico (*Counterbore*), onde se acomoda a cabeça do parafuso. O *Pattern on Path* repetiu o detalhe ao longo do caminho desenhado, e o *Circular Pattern* levou o padrão ao lado oposto. Na vista superior, consigo conferir a distribuição final dos 18 furos ao redor da flange.
+
+![Vista superior mostrando a distribuição dos furos pela flange](imagens/carter-superior.png)
+
+### Como usei o cárter para furar o bloco
+
+Com o bloco ativo, selecionei as duas faces da flange no comando *Project*. O print registra o momento da seleção, com *Projection Link* marcado. Essa projeção traz as posições dos furos para o esboço do bloco e mantém o vínculo com a geometria de origem. Assim, pude usar o próprio cárter como referência para alinhar a furação entre as duas peças.
+
+![Comando Project aberto com as duas faces da flange selecionadas em azul](imagens/carter-projecao.png)
+
+Na montagem, a junta rígida *As-Built Joint* mantém a posição relativa entre o cárter e o bloco. A aula usa furos roscados #4-40 UNC no bloco e mostra a inserção dos parafusos pelo *Insert Fastener*. O instrutor também demonstra a importação de um parafuso STEP do McMaster-Carr como alternativa.
+
+![Cárter montado sob o bloco do V8, com os recortes alinhados na face frontal](imagens/carter-montado.png)
+
+O que levo desta etapa para outro projeto é saber quando relacionar duas peças. Posso construir o corpo do cárter a partir da sua própria origem e, na montagem, vincular justamente a geometria que precisa coincidir nas duas peças, como os centros dos furos.
+
+**Aula de referência** · [Learn It — V8 Engine, Oil Pan](https://youtu.be/lMuGm5PdPNo)
+
+**Próxima etapa da playlist** — virabrequim (*crankshaft*).
